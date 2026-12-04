@@ -1,0 +1,36 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<TargetFramework>net8.0</TargetFramework>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<Nullable>enable</Nullable>
+
+		<!-- NuGet package information. -->
+		<PackageId>AuditKit.AspNetCore</PackageId>
+		<Version>0.1.0</Version>
+		<Authors>Vikash Kumar</Authors>
+
+		<Description>
+			Automatic HTTP request and response logging
+			for ASP.NET Core applications.
+		</Description>
+
+		<PackageLicenseExpression>MIT</PackageLicenseExpression>
+
+		<PackageTags>
+			audit;logging;aspnetcore;middleware;dotnet
+		</PackageTags>
+
+		<IsPackable>true</IsPackable>
+		<GeneratePackageOnBuild>false</GeneratePackageOnBuild>
+	</PropertyGroup>
+
+	<!-- Provides ASP.NET Core services. -->
+	<ItemGroup>
+		<FrameworkReference Include="Microsoft.AspNetCore.App" />
+	</ItemGroup>
+	<ItemGroup>
+	  <ProjectReference Include="..\AuditKit.Core\AuditKit.Core.csproj" />
+	</ItemGroup>
+
+</Project>

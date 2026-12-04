@@ -1,0 +1,42 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+
+	  <!-- NuGet package information. -->
+	  <PackageId>AuditKit.SqlServer</PackageId>
+	  <Version>0.1.0</Version>
+	  <Authors>Vikash Kumar</Authors>
+
+	  <Description>
+		  SQL Server storage provider for AuditKit.NET.
+	  </Description>
+
+	  <PackageLicenseExpression>MIT</PackageLicenseExpression>
+
+	  <PackageTags>
+		  audit;logging;sqlserver;dotnet;adonet
+	  </PackageTags>
+
+	  <IsPackable>true</IsPackable>
+	  <GeneratePackageOnBuild>false</GeneratePackageOnBuild>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Data.SqlClient" Version="7.1.2" />
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection" Version="11.0.0" />
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions" Version="11.0.0" />
+    <PackageReference Include="Microsoft.Extensions.Options" Version="8.0.2" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\AuditKit.Core\AuditKit.Core.csproj" />
+  </ItemGroup>
+	<!-- Include the database script inside the package. -->
+	<ItemGroup>
+		<EmbeddedResource Include="Scripts\Initialize.sql" />
+	</ItemGroup>
+
+</Project>

@@ -1,0 +1,6 @@
+@AuditKit.Sample.API_HostAddress = http://localhost:5243
+
+GET {{AuditKit.Sample.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

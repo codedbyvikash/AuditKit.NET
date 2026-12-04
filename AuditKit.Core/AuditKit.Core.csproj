@@ -1,0 +1,28 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<TargetFramework>net8.0</TargetFramework>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<Nullable>enable</Nullable>
+
+		<!-- Package information -->
+		<PackageId>AuditKit.Core</PackageId>
+		<Version>0.1.0</Version>
+		<Authors>Vikash Kumar</Authors>
+		<Description>
+			Core abstractions and models for AuditKit.NET.
+		</Description>
+
+		<!-- Open-source licence -->
+		<PackageLicenseExpression>MIT</PackageLicenseExpression>
+
+		<!-- Package search keywords -->
+		<PackageTags>
+			audit;logging;dotnet;api;database
+		</PackageTags>
+
+		<IsPackable>true</IsPackable>
+		<GeneratePackageOnBuild>false</GeneratePackageOnBuild>
+	</PropertyGroup>
+
+</Project>
